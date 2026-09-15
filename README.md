@@ -1,7 +1,7 @@
 # Hi, I'm James 👋
 
-💻 Junior Python Developer (learning backend development)  
-🌎 Based in Peru  
+💻 Junior Python API Developer (learning backend development)
+🌎 Based in Las Vegas, NV  
 🚀 Currently building APIs with FastAPI  
 
 ## Skills
@@ -12,7 +12,7 @@
 
 ## Projects
 - 🎮 RPG Game (Pygame)
-- 🛠️ (Upcoming) Task Manager API
+- 🛠️ (Upcoming) Expense Report Manager API
 
 ## Goals
-- Get my first junior developer role in 2026
+- Land my first junior developer role in 2026
